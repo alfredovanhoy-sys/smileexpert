@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact PerfectSmile — Book Your Consultation</title>
+<meta name="description" content="Get in touch with PerfectSmile to book a teeth whitening consultation, ask a question, or find our studio hours and location.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand"><span class="mark">PS</span> PerfectSmile</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#journal">Journal</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost">Book a Visit</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+    <h1>Let's talk about your smile.</h1>
+    <p>Questions about in-chair vs. take-home whitening, sensitivity, or pricing? Reach out, or book a free consultation directly below.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-grid">
+    <div class="contact-info-card">
+      <h3>Get in touch</h3>
+      <div class="contact-line">
+        <div class="ico">@</div>
+        <div><strong>Email</strong><span>hello@perfectsmile.example</span></div>
+      </div>
+      <div class="contact-line">
+        <div class="ico">TEL</div>
+        <div><strong>Phone</strong><span>(555) 014-2280</span></div>
+      </div>
+      <div class="contact-line">
+        <div class="ico">LOC</div>
+        <div><strong>Studio</strong><span>142 Willow Street, Suite 4, Riverdale</span></div>
+      </div>
+
+      <div class="hours-table">
+        <div><span>Monday – Friday</span><span>9:00 – 18:00</span></div>
+        <div><span>Saturday</span><span>10:00 – 15:00</span></div>
+        <div><span>Sunday</span><span>Closed</span></div>
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks — your message has been noted. We will be in touch shortly.');">
+      <p class="eyebrow">Send a Message</p>
+      <h3>Book a free consultation</h3>
+      <div class="form-row">
+        <div class="field">
+          <label for="fname">First name</label>
+          <input type="text" id="fname" name="fname" placeholder="Jane" required>
+        </div>
+        <div class="field">
+          <label for="lname">Last name</label>
+          <input type="text" id="lname" name="lname" placeholder="Doe" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+        </div>
+      </div>
+      <div class="field">
+        <label for="interest">I'm interested in</label>
+        <select id="interest" name="interest">
+          <option>In-Chair Whitening</option>
+          <option>Take-Home Whitening</option>
+          <option>Not sure yet — need advice</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us a little about your goals or any sensitivity concerns..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </div>
+
+  <div class="container">
+    <div class="map-frame">
+      <img src="https://images.unsplash.com/photo-1620775997990-ee3c25938b4c?w=1600&q=80&auto=format&fit=crop" alt="PerfectSmile studio location">
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="mark">PS</span> PerfectSmile</a>
+        <p>Professional, dentist-led teeth whitening — in-chair and take-home — designed for safe, lasting brightness.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#journal">Journal</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="index.html#services">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h5>Visit Us</h5>
+        <a href="contact.html">142 Willow Street, Suite 4</a>
+        <a href="contact.html">Mon–Sat, 9am–6pm</a>
+        <a href="contact.html">hello@perfectsmile.example</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PerfectSmile Dental Whitening Studio. All rights reserved.</span>
+      <span>Designed for brighter, healthier smiles.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
